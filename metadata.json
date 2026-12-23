@@ -1,0 +1,6 @@
+{
+  "name": "RepoAudit",
+  "description": "Automated code review and security audit workbench that transforms GitHub repositories, source files, or linter logs into structured four-section engineering reports with copy-ready patches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
